@@ -1,4 +1,4 @@
-# 🏔️ Jailoo ASCII
+# Jailoo ASCII
 
 **A real-time 60 FPS WebGL2 HDR ASCII landscape of Kyrgyzstan's Tian Shan mountains, alpine lake, and traditional Kyrgyz *Boz Üy* (yurt).**
 
@@ -8,7 +8,7 @@ Zero external runtime dependencies. Pure procedural GLSL ES 3.00 shaders, 5-pass
   <img src="./assets/preview.gif" alt="Jailoo ASCII — Full Day-to-Night Cycle Demo" width="100%" />
 </p>
 
-> 🎬 **Full HD Video:** [assets/jailoo-demo.mp4](./assets/jailoo-demo.mp4)
+> **Full HD Video:** [assets/jailoo-demo.mp4](./assets/jailoo-demo.mp4)
 
 <p align="center">
   <img src="./assets/day.png" alt="Tian Shan Alpine Day" width="49%" />
@@ -17,7 +17,7 @@ Zero external runtime dependencies. Pure procedural GLSL ES 3.00 shaders, 5-pass
 
 ---
 
-## ✨ Features
+## Features
 
 - **Locked 60 FPS WebGL2 5-Pass HDR Pipeline**
   - Renders an internal linear-HDR procedural landscape (`RGBA16F` half-float FBOs with automatic `RGBA8` 4× HDR fallback) through a crisp HD monospace ASCII glyph atlas, Karis-weighted bright-pass extraction, dual-scale separable Gaussian bloom, and ACES filmic tone mapping.
@@ -32,7 +32,7 @@ Zero external runtime dependencies. Pure procedural GLSL ES 3.00 shaders, 5-pass
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Run Standalone (Zero Dependencies)
 
@@ -77,7 +77,7 @@ export default function App() {
 
 ---
 
-## 🧩 Shader Pipeline Architecture
+## Shader Pipeline Architecture
 
 | Pass | Target | Purpose |
 | :--- | :--- | :--- |
